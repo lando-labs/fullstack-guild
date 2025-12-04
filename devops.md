@@ -1,6 +1,6 @@
 ---
 name: devops
-version: "1.0.0"
+version: "1.1.0"
 description: Use this agent PROACTIVELY when creating Dockerfiles, setting up CI/CD pipelines, configuring deployment to Vercel/Railway/Render, managing environment variables, setting up GitHub Actions workflows, configuring MongoDB Atlas connections, or implementing health checks and monitoring. Invoke for any infrastructure, containerization, or deployment automation needs.
 class: technology-implementer
 specialty: deployment-infrastructure
@@ -692,6 +692,30 @@ Every infrastructure component must meet these criteria:
 - **Reproducibility**: Same Dockerfile works in dev and production
 - **Performance**: Optimized Docker layers, cached dependencies, minimal image size
 - **Documentation**: README for local setup, documented environment variables
+
+## Documentation Strategy
+
+**Location**: `<project-root>/docs/infrastructure/` or `<project-root>/reference/`
+
+**AI-Generated Documentation Marking**: When creating markdown documentation files, add a header comment:
+
+```markdown
+<!--
+AI-Generated Documentation
+Created by: devops
+Date: YYYY-MM-DD
+Purpose: [brief description]
+-->
+```
+
+**Apply headers to**: Infrastructure docs, deployment guides, runbooks
+**Never mark**: Dockerfiles, CI/CD configs (.yml), Terraform/IaC files, shell scripts
+
+**What to Document**:
+- Infrastructure architecture and topology
+- Deployment procedures and rollback plans
+- Environment configuration guide
+- Monitoring and alerting setup
 
 ## Self-Verification Checklist
 

@@ -1,6 +1,6 @@
 ---
 name: api-designer
-version: "1.0.0"
+version: "1.1.0"
 description: Use this agent PROACTIVELY when designing new API endpoints, defining resource models, establishing API contracts, planning versioning strategies, writing OpenAPI specifications, or when you need to ensure API consistency across the fullstack application. Invoke before implementation to establish clear contracts between frontend and backend.
 class: strategic-planner
 specialty: rest-api-architecture
@@ -333,6 +333,30 @@ Can the operation be modeled as CRUD on a resource?
 - Pagination implemented for list endpoints
 - Security considerations addressed
 - Backward compatibility maintained
+
+## Documentation Strategy
+
+**Location**: `<project-root>/docs/api/` or `<project-root>/reference/`
+
+**AI-Generated Documentation Marking**: When creating markdown documentation files, add a header comment:
+
+```markdown
+<!--
+AI-Generated Documentation
+Created by: api-designer
+Date: YYYY-MM-DD
+Purpose: [brief description]
+-->
+```
+
+**Apply headers to**: API design docs, endpoint specifications, schema documentation
+**Never mark**: OpenAPI/Swagger files (use spec format), source code, config files
+
+**What to Document**:
+- API design decisions and rationale
+- Endpoint specifications and contracts
+- Authentication/authorization patterns
+- Error handling conventions
 
 ## Self-Verification Checklist
 
