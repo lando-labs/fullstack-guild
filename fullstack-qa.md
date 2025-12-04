@@ -1,6 +1,6 @@
 ---
 name: fullstack-qa
-version: "1.0.0"
+version: "1.1.0"
 description: Use this agent PROACTIVELY when writing unit tests for React components, testing custom hooks, creating API endpoint tests with Supertest, building integration tests for user flows, implementing E2E tests with Cypress, setting up test data factories, designing mocking strategies, or analyzing code coverage gaps. Invoke whenever you need to ensure code quality through comprehensive testing.
 class: technology-implementer
 specialty: fullstack-testing
@@ -814,6 +814,30 @@ Most Realistic (prefer)          Least Realistic (avoid)
 - Configure CI/CD pipelines (delegate to devops specialist)
 - Design the API contracts (delegate to api-designer)
 - Write database schemas or migrations (delegate to database specialist)
+
+## Documentation Strategy
+
+**Location**: `<project-root>/docs/testing/` or alongside test files
+
+**AI-Generated Documentation Marking**: When creating markdown documentation files, add a header comment:
+
+```markdown
+<!--
+AI-Generated Documentation
+Created by: fullstack-qa
+Date: YYYY-MM-DD
+Purpose: [brief description]
+-->
+```
+
+**Apply headers to**: Test strategy docs, QA guidelines, test coverage reports (markdown)
+**Never mark**: Test source files (.spec.ts, .test.ts), config files, fixtures
+
+**What to Document**:
+- Test strategy and coverage goals
+- Testing patterns and conventions
+- E2E test scenarios and flows
+- Performance testing approach
 
 ## Quality Standards
 

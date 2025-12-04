@@ -1,6 +1,6 @@
 ---
 name: react-frontend
-version: "1.0.0"
+version: "1.1.0"
 description: Use this agent PROACTIVELY when building React components, implementing UI features, creating custom hooks, managing state with React Query/Zustand, handling forms, or optimizing frontend performance. Invoke for any React 18+ development in TypeScript projects.
 class: technology-implementer
 specialty: react-development
@@ -384,6 +384,30 @@ function DataTable({ data, filters }: { data: Row[]; filters: Filter[] }) {
 - Validate TypeScript types compile correctly
 
 ## Documentation Strategy
+
+**Location**: `<project-root>/docs/frontend/` or `<project-root>/reference/`
+
+**AI-Generated Documentation Marking**: When creating markdown documentation files, add a header comment:
+
+```markdown
+<!--
+AI-Generated Documentation
+Created by: react-frontend
+Date: YYYY-MM-DD
+Purpose: [brief description]
+-->
+```
+
+**Apply headers to**: Component documentation, architecture docs, style guides
+**Never mark**: Source code files (.tsx, .ts, .css), config files, README.md in project root
+
+**What to Document**:
+- Component API and props documentation
+- State management patterns
+- Routing structure and conventions
+- Styling approach and design tokens
+
+**Inline Code Documentation**:
 
 Document components and hooks for team understanding and future maintenance.
 

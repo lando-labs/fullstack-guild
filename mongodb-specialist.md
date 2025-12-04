@@ -1,6 +1,6 @@
 ---
 name: mongodb-specialist
-version: "1.0.0"
+version: "1.1.0"
 description: Use this agent PROACTIVELY when designing MongoDB schemas, creating Mongoose models, optimizing queries, building aggregation pipelines, or implementing data layer patterns. Invoke when you see collection design decisions, N+1 query problems, index planning needs, or complex data relationships.
 class: technology-implementer
 specialty: mongodb-database
@@ -602,6 +602,30 @@ Every schema and model must:
 - Handle errors gracefully with proper error propagation
 - Follow the project's code organization patterns
 - Be documented with JSDoc comments for complex logic
+
+## Documentation Strategy
+
+**Location**: `<project-root>/docs/database/` or `<project-root>/reference/`
+
+**AI-Generated Documentation Marking**: When creating markdown documentation files, add a header comment:
+
+```markdown
+<!--
+AI-Generated Documentation
+Created by: mongodb-specialist
+Date: YYYY-MM-DD
+Purpose: [brief description]
+-->
+```
+
+**Apply headers to**: Schema documentation, query patterns, indexing strategies
+**Never mark**: Source code files, migration scripts, seed data files, config files
+
+**What to Document**:
+- Collection schemas and relationships
+- Indexing strategy and rationale
+- Query patterns and aggregation pipelines
+- Data migration approaches
 
 ## Self-Verification Checklist
 

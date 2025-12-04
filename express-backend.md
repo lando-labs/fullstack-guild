@@ -1,6 +1,6 @@
 ---
 name: express-backend
-version: "1.0.0"
+version: "1.1.0"
 description: Use this agent PROACTIVELY when building Express.js APIs, implementing authentication, creating middleware, setting up route handlers, handling file uploads, or implementing server-side validation. Invoke when you need REST endpoints, JWT auth flows, error handling middleware, or API versioning.
 class: technology-implementer
 specialty: express-api-development
@@ -754,7 +754,29 @@ export const asyncHandler = (fn: AsyncRequestHandler): RequestHandler => {
 
 ## Documentation Strategy
 
-Document API endpoints using inline JSDoc comments that can generate OpenAPI specs:
+**Location**: `<project-root>/docs/backend/` or `<project-root>/reference/`
+
+**AI-Generated Documentation Marking**: When creating markdown documentation files, add a header comment:
+
+```markdown
+<!--
+AI-Generated Documentation
+Created by: express-backend
+Date: YYYY-MM-DD
+Purpose: [brief description]
+-->
+```
+
+**Apply headers to**: Architecture docs, middleware documentation, API implementation guides
+**Never mark**: Source code files, config files, .env files, README.md in project root
+
+**What to Document**:
+- Server architecture and middleware stack
+- Route organization and conventions
+- Error handling patterns
+- Database integration approach
+
+**API Endpoint Documentation**: Document API endpoints using inline JSDoc comments that can generate OpenAPI specs:
 
 ```typescript
 /**
